@@ -114,7 +114,7 @@ For opportunities or consultancy, email: [dcaguoru@gmail.com](mailto:dcaguoru@gm
 
 - DAVID AGUORU  
 - Cyber Security & Digital Forensics Graduate | System Administrator | MSc Network & Information Security  
-- London, United Kingdom | 07940 087223 | dcaguoru@gmail.com | linkedin.com/in/david-aguoru-a01a0b240
+- London, United Kingdom | dcaguoru@gmail.com | linkedin.com/in/david-aguoru-a01a0b240
 
 
 Thanks for visiting — let’s build secure, practical solutions together. 🚀
