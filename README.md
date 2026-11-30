@@ -20,10 +20,10 @@ Cyber Security and Digital Forensics graduate with hands-on IT support, systems 
 ---
 
 ## Core Skills
-- IT support & troubleshooting · Systems administration · Microsoft Office  
-- Cybersecurity support · Incident investigation · Digital forensics · OSINT  
-- Web development (HTML, CSS, JavaScript) · Git & GitHub · Technical documentation  
-- Security research · Threat intelligence · Business analysis
+- IT Support & Troubleshooting · Systems Administration · Microsoft Office  
+- Cybersecurity Support · Incident Investigation · Digital Forensics · OSINT  
+- Web development (HTML, CSS, JavaScript) · Git & GitHub · Technical Documentation  
+- Security Research · Threat Intelligence · Business Analysis
 
 ---
 
