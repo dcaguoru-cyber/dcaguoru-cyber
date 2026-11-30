@@ -30,9 +30,10 @@ Cyber Security and Digital Forensics graduate with hands-on IT support, systems 
 ## Experience
 System Administrator | Chivic London Limited — London (Part-time)  
 Apr 2025 – Sep 2026
-- Provided technical support for WhatsApp Desktop including biometric authentication, account linking and secure access workflows.
-- Supported clients with Microsoft applications and common digital-system issues, resolving access and configuration problems.
-- Delivered printer/setup and scanning support and clear, customer-focused technical assistance in a busy part-time environment.
+- Designed, maintained and updated company websites, ensuring content accuracy, availability and reliable digital support for ongoing business operations.
+- Diagnosed and resolved hardware, software, connectivity, printing and scanning issues, providing user-focused troubleshooting and technical guidance to maintain effective day-to-day business operations.
+- I deliver technical support across desktop applications, user accounts, authentication, system access, digital communication platforms and cloud-based business systems, including password resets and application troubleshooting.
+
 
 
 
