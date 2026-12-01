@@ -86,7 +86,8 @@ MSc-level network & information security topics, advanced SOC operations, secure
 ---
 
 ## Achievements & Recognition
-- 2024 Bright Ideas Competition Finalist — Kingston University (DaveTraceTech)  
+- 2019 - Silver Achievement in Religious Studies with Rutlish School
+- 2024 Bright Ideas Competition Finalist — Kingston University (DaveTraceTech; formerly Card Location Tracker)  
 - Active contributor to practical cybersecurity projects, independent simulations and SOC investigation concepts.
 
 ---
