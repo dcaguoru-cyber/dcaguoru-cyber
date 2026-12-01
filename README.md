@@ -9,7 +9,7 @@ Building practical security and fraud-prevention solutions — SOC-focused, rese
 - Location: London, United Kingdom   
 - Email: [dcaguoru@gmail.com](mailto:dcaguoru@gmail.com)  
 - LinkedIn: [david-aguoru-a01a0b240](https://www.linkedin.com/in/david-aguoru-a01a0b240/)  
-- Portfolio: https://dcaguoru-cyber.github.io/personal/   
+- Portfolio: https://dcaguoru-cyber.github.io/portfolio/    
 - GitHub: [@dcaguoru-cyber](https://github.com/dcaguoru-cyber)
 
 ---
