@@ -76,13 +76,18 @@ Personal portfolio — personal (repo: `personal`)
 
 ## Certifications
 
-- ## BCS — The Ethical IT Professional — May 2026  
+- ## BCS — The Ethical IT Professional  
 https://www.bcs.org/validate-your-digital-badge/?credential=4ecb9033-20ca-428a-9c68-2576bf1f842c 
 
  
-- ## Mastercard / Forage — Cybersecurity Job Simulation — August 2026
-<img width="800" height="558" alt="mastercard_cybersecurity_job_simulation" src="https://github.com/user-attachments/assets/87c91761-047b-404c-97b3-090ee2558fd1" />
+- ## Mastercard / Forage — Cybersecurity Job Simulation 
+https://www.theforage.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_6a74969f274fe2888e409a03_1786030255820_completion_certificate.pdf 
 
+- ## Cisco — Cyber Threat Management
+https://www.credly.com/badges/88e62091-83b1-4be2-850c-5fca91212f2f/linked_in_profile 
+
+- ## Model Context Protocol: Advanced Topics
+https://academy.claude.com/verify/0521dc12d9f3a41262b700bd3ac0e18e 
 
 ---
 
