@@ -2,6 +2,7 @@
 
 Cyber Security & Digital Forensics Graduate | System Administrator | MSc Network & Information Security student  
 Building practical security and fraud-prevention solutions — SOC-focused, research-led, and product-minded.
+
 Building DaveTraceTech and DAShield.
 
 ---
