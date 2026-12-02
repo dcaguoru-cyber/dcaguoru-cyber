@@ -77,7 +77,8 @@ Personal portfolio — personal (repo: `personal`)
 ## Certifications
 
 - ## BCS — The Ethical IT Professional — May 2026  
-<img width="785" height="786" alt="bcs_ethical_it_professional" src="https://github.com/user-attachments/assets/7cb96cf9-ef7f-41c6-bbc6-f6140968bafe" />
+https://www.bcs.org/validate-your-digital-badge/?credential=4ecb9033-20ca-428a-9c68-2576bf1f842c 
+
  
 - ## Mastercard / Forage — Cybersecurity Job Simulation — August 2026
 <img width="800" height="558" alt="mastercard_cybersecurity_job_simulation" src="https://github.com/user-attachments/assets/87c91761-047b-404c-97b3-090ee2558fd1" />
