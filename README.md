@@ -42,11 +42,10 @@ Apr 2025 – Sep 2026
 ---
 
 ## Education
-- MSc Network and Information Security with Management — Kingston University (Professional Placement) — 2026–2028 (current)  
-- BSc (Hons) Cyber Security & Digital Forensics — Kingston University — Sep 2023 – Jun 2026  
-  - Final-year project: Investigating CSI Linux as a Digital Forensic Platform
-- BTEC Level 3 Extended Diploma — RR6 — Sep 2021 – Jun 2023  
-- GCSEs — Rutlish School — Sep 2016 – Jun 2021
+- MSc Network and Information Security with Management: Kingston University (Professional Placement) — 2026–2028 (current) 
+- BSc (Hons) Cyber Security & Digital Forensics: Kingston University — Sep 2023 – Jun 2026  
+- BTEC Level 3 Extended Diploma: RR6 — Sep 2021 – Jun 2023  
+- GCSEs: Rutlish School — Sep 2016 – Jun 2021
 
 ---
 
@@ -61,6 +60,7 @@ Investigating CSI Linux as a Digital Forensic Platform — Kingston University (
 Founder / Project Lead — DaveTraceTech (2023 – Present)  
 - Early-stage cybersecurity & card-fraud prevention concept focused on stronger authentication, fraud alerts, voice verification ideas, case tracking and an Emergency Fake Password Policy (EFPP) concept.
 - Built a GitHub Pages prototype and reached the finals of Kingston University’s Bright Ideas Competition (selected from ~500 entrants).
+- Live at: https://dcaguoru-cyber.github.io/davetracetech/
 
 Project Lead — DAShield (November 2026 - Present)
 - Free AI consent-governance concept designed to prevent the unauthorised use of identifiable individuals' photos and videos in AI-generated or manipulated content without their permission.
@@ -68,6 +68,7 @@ Project Lead — DAShield (November 2026 - Present)
 
 Project Lead — DAPilot (February 2026 - September 2026)  
 - Prototype AI-assisted SOC workflow concept to reduce alert investigation time, structure findings, enrich IOCs, map to MITRE ATT&CK and generate response recommendations.
+- Live at: https://dcaguoru-cyber.github.io/dapilot
 
 Personal portfolio — personal (repo: `personal`)  
 - Hosted site showcasing projects, skills, qualifications and services. Live at: https://dcaguoru-cyber.github.io/personal/
