@@ -62,20 +62,24 @@ Founder / Project Lead — DaveTraceTech (2023 – Present)
 - Early-stage cybersecurity & card-fraud prevention concept focused on stronger authentication, fraud alerts, voice verification ideas, case tracking and an Emergency Fake Password Policy (EFPP) concept.
 - Built a GitHub Pages prototype and reached the finals of Kingston University’s Bright Ideas Competition (selected from ~500 entrants).
 
-Creator — DAPilot (2026 – Present)  
+Project Lead — DAShield (November 2026 - Present)
+- Free AI consent-governance concept designed to prevent the unauthorised use of identifiable individuals' photos and videos in AI-generated or manipulated content without their permission.
+- Live at: https://dcaguoru-cyber.github.io/DAShield/
+
+Project Lead — DAPilot (February 2026 - September 2026)  
 - Prototype AI-assisted SOC workflow concept to reduce alert investigation time, structure findings, enrich IOCs, map to MITRE ATT&CK and generate response recommendations.
 
 Personal portfolio — personal (repo: `personal`)  
-- Hosted site showcasing projects, skills, qualifications and services. Live: https://dcaguoru-cyber.github.io/personal/
+- Hosted site showcasing projects, skills, qualifications and services. Live at: https://dcaguoru-cyber.github.io/personal/
 
 ---
 
 ## Certifications
 
-- ## BCS — The Ethical IT Professional (online learning module) — 11 May 2026  
+- ## BCS — The Ethical IT Professional — May 2026  
 <img width="785" height="786" alt="bcs_ethical_it_professional" src="https://github.com/user-attachments/assets/7cb96cf9-ef7f-41c6-bbc6-f6140968bafe" />
  
-- ## Mastercard / Forage — Cybersecurity Job Simulation — Certificate of Completion — 6 Aug 2026
+- ## Mastercard / Forage — Cybersecurity Job Simulation — August 2026
 <img width="800" height="558" alt="mastercard_cybersecurity_job_simulation" src="https://github.com/user-attachments/assets/87c91761-047b-404c-97b3-090ee2558fd1" />
 
 
